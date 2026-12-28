@@ -1,0 +1,3 @@
+// Device builds can override these defaults without changing the shared project.
+PRODUCT_BUNDLE_IDENTIFIER = org.example.komet
+#include? "Signing.local.xcconfig"
